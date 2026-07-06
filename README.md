@@ -38,8 +38,6 @@ Two changes were made:
   the "feels slow/janky" complaint even before file sizes shrink).
 
 ## 3. Compressing your existing images
-I don't have your actual image files, so I couldn't compress them from my
-end. Instead, run this once on your machine:
 
 ```bash
 npm install sharp --save-dev
